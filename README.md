@@ -1,7 +1,8 @@
 ## Hi, I'm Daniel
 
 - Currently studying Game and Media Technology at the Utrecht University
-- I build games in Unity
+- I build games in Unity and want to create accessible experiences
+- Games that are silly and teach you something are the best!
 
 Happy to connect on LinkedIn and collaborate!
 <!--

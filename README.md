@@ -1,10 +1,14 @@
-## Hi there 👋
+## Hi, I'm Daniel
 
+- Currently studying Game and Media Technology at the Utrecht University
+- I build games in Unity
+
+Happy to connect on LinkedIn and collaborate!
 <!--
 **d-theophanous/d-theophanous** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
-
+- 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
